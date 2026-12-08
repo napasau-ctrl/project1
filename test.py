@@ -1,4 +1,4 @@
-# main.py
+# test.py
 import time
 import config
 from wifi import connect_wifi
